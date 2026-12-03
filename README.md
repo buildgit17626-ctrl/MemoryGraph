@@ -2,6 +2,14 @@
 
 An evidence-aware, local demonstration of personalized memory retrieval for coding assistance. It uses fictional synthetic memories and does **not** claim real-user improvement or production readiness.
 
+## Related preprint
+
+Dhruv Brahmbhatt. *When Relevant Memories Become Outdated: Evaluating Context Selection and Reliability in Small Language Models*. Zenodo preprint, version 1.0.0, 3 December 2026. [DOI 10.5281/zenodo.24775582](https://doi.org/10.5281/zenodo.24775582) · [Public record and research files](https://zenodo.org/records/24775582).
+
+The study evaluates MemoryGraph V2 on 20 external update dialogues and reports a separate coding study. The Zenodo record includes the evaluated source, appendix and reproducibility files. The setup and synthetic results below describe the earlier MVP.
+
+[Memory Under Interference](https://doi.org/10.5281/zenodo.24500468) is a separate preprint.
+
 ## Research question
 
 Can selective retrieval of relevant user memories improve AI coding assistance while avoiding unnecessary context? This MVP implements retrieval and transparency components; it does not answer the question with real-user evidence.
